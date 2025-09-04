@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="250.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.parking.VerificationController">
+   <children>
+      <Label layoutX="65.0" layoutY="27.0" styleClass="label-title" stylesheets="@styles/recover.css" text="Email Verification">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+      <Label layoutX="47.0" layoutY="70.0" styleClass="label-subtitle" stylesheets="@styles/recover.css" text="Enter the code sent to your email">
+         <font>
+            <Font name="Arial Bold" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="codeField" layoutX="29.0" layoutY="106.0" prefHeight="38.0" prefWidth="241.0" styleClass="textfield" stylesheets="@styles/recover.css" />
+      <Button fx:id="verifyButton" layoutX="153.0" layoutY="193.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="80.0" styleClass="button-primary" stylesheets="@styles/recover.css" text="Verify" AnchorPane.bottomAnchor="19.400000000000006" />
+      <Button fx:id="cancel1Button" layoutX="65.0" layoutY="194.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="80.0" styleClass="button-secondary" stylesheets="@styles/recover.css" text="Cancle" AnchorPane.bottomAnchor="19.19999999999999" />
+      <Hyperlink fx:id="resendLink" layoutX="63.0" layoutY="152.0" stylesheets="@styles/recover.css" text="Didn't receive code? Resend" />
+      <Button fx:id="close2" layoutX="257.0" layoutY="11.0" mnemonicParsing="false" onAction="#close" prefHeight="0.0" prefWidth="48.0" styleClass="close" stylesheets="@styles/recover.css" AnchorPane.rightAnchor="2.0" AnchorPane.topAnchor="2.0">
+         <graphic>
+            <FontAwesomeIcon glyphName="CLOSE" size="1.2em" />
+         </graphic></Button>
+   </children>
+</AnchorPane>

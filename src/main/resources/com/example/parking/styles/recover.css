@@ -1,0 +1,105 @@
+/* ========= Universal Styling ========= */
+.root {
+    -fx-font-family: "Segoe UI", "Yu Gothic UI", sans-serif;
+    -fx-background-color: #f9fbfd;
+}
+
+/* ========= Label Styling ========= */
+.label-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a355e;
+}
+
+.label-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #495057;
+}
+
+/* ========= TextField Styling ========= */
+.textfield {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #88c3f9;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8px 10px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #333;
+    -fx-prompt-text-fill: #a0bcd3;
+}
+
+.textfield:focused {
+    -fx-border-color: #1e88e5;
+    -fx-effect: dropshadow(three-pass-box, rgba(30, 136, 229, 0.15), 6, 0, 0, 2);
+}
+
+/* ========= Primary Button (Blue) ========= */
+.button-primary {
+    -fx-background-color: linear-gradient(to right, #4da6ff, #1e88e5);
+    -fx-text-fill: #fff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 8 20 8 20;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(30, 136, 229, 0.25), 4, 0, 0, 0);
+    -fx-font-size: 13px;
+}
+
+.button-primary:hover {
+    -fx-background-color: linear-gradient(to right, #66b0ff, #3499f3);
+}
+
+.button-primary:pressed {
+    -fx-background-color: #1976d2;
+}
+
+/* ========= Secondary Button (Cancel) ========= */
+.button-secondary {
+    -fx-background-color: #e6e6e6;
+    -fx-text-fill: #333;
+    -fx-font-weight: normal;
+    -fx-background-radius: 20;
+    -fx-padding: 8 20 8 20;
+    -fx-cursor: hand;
+    -fx-font-size: 13px;
+    -fx-border-color: #ccc;
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #d0d0d0;
+}
+
+/* ========= Blue Link (for Resend, etc.) ========= */
+.link-label {
+    -fx-text-fill: #1e88e5;
+    -fx-underline: true;
+    -fx-font-size: 12px;
+}
+
+.link-label:hover {
+    -fx-text-fill: #0d47a1;
+}
+
+Hyperlink {
+    -fx-text-fill: #5eb4ff;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+    -fx-font-size: 13px;
+    -fx-font-family: "Yu Gothic UI";
+}
+
+Hyperlink:hover {
+    -fx-text-fill: #004683;
+    -fx-underline: true;
+}
+
+.close{
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+.close:hover{
+    -fx-background-color: #ff5252;
+}

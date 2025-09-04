@@ -1,0 +1,111 @@
+.left-form{
+    -fx-background-color: #DBF3FD;
+    -fx-border-color: #78b8f3;
+    -fx-border-width: .4px 0px .4px .4px;
+}
+
+.right-form{
+    -fx-background-color: #fff;
+    -fx-border-color: #78b8f3;
+    -fx-border-width: .4px .4px .4px 0px;
+}
+
+.close{
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+.close:hover{
+    -fx-background-color: #ff5252;
+}
+
+/* Enhanced textfield styling with animation */
+.textfield{
+    -fx-background-color: transparent;
+    -fx-border-color: #78b8f3;
+    -fx-border-width: 0px 0px 1px 0px;
+    -fx-font-size: 14px;
+    -fx-font-family: "Yu Gothic UI";
+    -fx-padding: 5px 0px 5px 5px;
+    -fx-prompt-text-fill: #78b8f3;
+    -fx-transition: border-color 0.3s ease;
+}
+
+.textfield:focused{
+    -fx-border-color: #2c9de7;
+    -fx-border-width: 0px 0px 2px 0px;
+    -fx-effect: dropshadow(three-pass-box, rgba(44, 157, 231, 0.2), 10, 0, 0, 0);
+    -fx-prompt-text-fill: #2c9de7;
+}
+
+/* Animated login button with gradient */
+.login-btn{
+    -fx-background-color: linear-gradient(to right, #2c9de7, #4bb6e7);
+    -fx-background-radius: 20px;
+    -fx-font-size: 15px;
+    -fx-text-fill: #fff;
+    -fx-font-family: "Yu Gothic UI Semibold";
+    -fx-cursor: hand;
+    -fx-padding: 10px 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(44, 157, 231, 0.4), 5, 0, 0, 0);
+}
+
+.login-btn:hover{
+    -fx-background-color: linear-gradient(to right, #4bb6e7, #71c0f8);
+    -fx-effect: dropshadow(three-pass-box, rgba(44, 157, 231, 0.6), 8, 0, 0, 0);
+    -fx-translate-y: -1px;
+}
+
+.login-btn:pressed {
+    -fx-background-color: linear-gradient(to right, #2b87af, #3487e0);
+    -fx-translate-y: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(44, 157, 231, 0.4), 2, 0, 0, 0);
+}
+
+/* Stylish hyperlink for forgot password */
+Hyperlink {
+    -fx-text-fill: #5eb4ff;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+    -fx-font-size: 13px;
+    -fx-font-family: "Yu Gothic UI";
+}
+
+Hyperlink:hover {
+    -fx-text-fill: #004683;
+    -fx-underline: true;
+}
+
+/* Login form container styling */
+.parent {
+    -fx-background-color: #f6f5f5;
+}
+
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom right, #DBF3FD, #a2d9ff);
+}
+
+/* Input field icons */
+.input-icon {
+    -fx-fill: #78b8f3;
+}
+
+.label-title {
+    -fx-font-family: "Segoe UI Semibold", "Yu Gothic UI Semibold";
+    /*-fx-font-size: 30px;*/
+    -fx-text-fill: linear-gradient(to right, #004683, #2c9de7);
+    -fx-effect: dropshadow(three-pass-box, rgba(44, 157, 231, 0.3), 4, 0, 0, 1);
+}
+
+.label-subtitle {
+    -fx-font-family: "Yu Gothic UI";
+    /*-fx-font-size: 18px;*/
+    -fx-text-fill: #004683;
+    -fx-effect: dropshadow(three-pass-box, rgba(44, 157, 231, 0.15), 1.5, 0, 0, 0.5);
+}
+
+
+/* Animation for text fields */
+@keyframes glow {
+    from { -fx-border-color: #78b8f3; }
+    to { -fx-border-color: #2c9de7; }
+}
